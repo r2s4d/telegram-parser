@@ -1,0 +1,39 @@
+# Чувствительные данные
+.env
+*.session
+*.session-journal
+
+# Папка sessions - игнорировать содержимое, но оставить папку
+sessions/*
+!sessions/.gitkeep
+
+# Папка data - игнорировать содержимое, но оставить папку
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Промпт файл
+prompt.txt*
